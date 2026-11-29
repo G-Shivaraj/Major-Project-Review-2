@@ -1,0 +1,4 @@
+Category,Count,Expected,Percentage,Imbalance%
+<30 (Early),6285,23330,8.98,-73.1
+  >30 (Late),22226,23330,31.76,-4.7
+NO (None),41479,23330,59.26,77.8

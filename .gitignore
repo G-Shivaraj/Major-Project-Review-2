@@ -1,0 +1,13 @@
+# Ignore previous healthcare dataset EDA
+EDA_Analysis/
+
+# Ignore superseded multi-panel diabetes EDA plots & scripts
+eda-version-2/EDA_Plots/
+eda-version-2/eda_diabetes.py
+eda-version-2/02_eda_enhanced.py
+
+# Python & OS artifacts
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

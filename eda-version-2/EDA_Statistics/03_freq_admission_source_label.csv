@@ -1,0 +1,18 @@
+admission_source_label,Count,Percentage
+ Emergency Room,57494,56.5
+ Physician Referral,29565,29.05
+Unknown,6781,6.66
+Transfer from a hospital,3187,3.13
+ Transfer from another health care facility,2264,2.22
+Clinic Referral,1104,1.08
+ Transfer from a Skilled Nursing Facility (SNF),855,0.84
+HMO Referral,187,0.18
+ Not Mapped,161,0.16
+ Not Available,125,0.12
+ Court/Law Enforcement,16,0.02
+ Transfer from hospital inpt/same fac reslt in a sep claim,12,0.01
+ Transfer from critial access hospital,8,0.01
+ Extramural Birth,2,0.0
+Normal Delivery,2,0.0
+ Transfer from Ambulatory Surgery Center,2,0.0
+ Sick Baby,1,0.0

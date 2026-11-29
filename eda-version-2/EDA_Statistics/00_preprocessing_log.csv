@@ -1,0 +1,14 @@
+original_rows,101766
+after_remove_deceased,~98k
+after_dedup,69990
+dropped_columns,"encounter_id, patient_nbr, weight, payer_code, medical_specialty, examide, citoglipton"
+age_encoding,midpoint of bracket
+missing_race,mode-filled
+missing_glu_a1c,NaN → 'None' (not tested)
+diag_codes,ICD-9 → 14 clinical categories
+medication_encoding,"aggregated to num_prescribed, num_changed, top-5 binary, insulin ordinal"
+ohe_columns,"['race', 'admission_type', 'discharge_disposition', 'admission_source', 'diag_group_1', 'diag_group_2', 'diag_group_3']"
+target_original,readmitted (<30 / >30 / NO)
+target_code,readmitted_code (0/1/2)
+target_binary,early_readmission (0/1)
+final_shape,69990 × 100
